@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Rakshitha</h1>
-<h3 align="center">Aspiring Data Scientist & Data Analyst |SQL Power User |Adept Power Bi, MS Excel, ML |Recent Graduate with a knack for turning data into valuable stories |Eager to contribute and learn</h3>
+<h3 align="center">Associate Content Analyst|SQL Power User |Adept Power Bi, MS Excel, ML |Turning data into valuable stories </h3>
 
 - 🔭 I’m currently working on **Project works and Skill enhancement.**
 
